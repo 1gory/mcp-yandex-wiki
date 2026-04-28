@@ -1,0 +1,36 @@
+{
+  "name": "mcp-yandex-wiki",
+  "version": "0.1.0",
+  "description": "MCP server for Yandex Wiki API v1 — read/write pages, attachments, comments, dynamic tables.",
+  "type": "module",
+  "bin": {
+    "mcp-yandex-wiki": "dist/server.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "prepare": "npm run build",
+    "start": "node dist/server.js",
+    "dev": "tsc --watch"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.4"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.4.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/1gory/mcp-yandex-wiki.git"
+  },
+  "keywords": ["mcp", "yandex", "wiki", "claude", "ai"],
+  "license": "MIT"
+}
